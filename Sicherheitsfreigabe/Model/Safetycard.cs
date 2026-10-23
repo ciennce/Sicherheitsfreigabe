@@ -6,11 +6,11 @@
 
         private readonly int _ownerId; 
 
-        private DateTime LastUsed { get; set; }
+        public DateTime LastUsed { get; private set; }
 
         private ReleaseLevel _releaseLevel;
 
-        private Sector _Sector;
+        private readonly Sector _Sector;
 
         public Safetycard(int pCardId, int pOwnerId, DateTime pLastUsed, Sector sector)
         {
