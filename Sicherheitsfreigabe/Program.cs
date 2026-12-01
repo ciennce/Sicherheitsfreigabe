@@ -2,10 +2,10 @@
 {
     class Program
     {
-
-
         static void Main(string[] args)
         {
+            using var _logFile = new LogFile();
+
             DateTime now = DateTime.Now;
             DateTime today = DateTime.Today;
             var employees = new EmployeeData();
@@ -46,6 +46,8 @@
                 Console.WriteLine(cardId);
             }
 
+            _logFile.AddLog("abc");
+
             while (true)
             {
                 Terminal.GUI();
@@ -57,11 +59,15 @@
                     _ => "Not identified key. Try Again."
                 };
 
+                _logFile.AddLog("keine ahnung");
+
                 Console.Clear();
                 Console.WriteLine(outPut);
                 Console.ReadLine();
                 Console.Clear();
             }
+
+
         }
     }
 }
