@@ -9,7 +9,7 @@ namespace Sicherheitsfreigabe
         private readonly StreamWriter _streamWriter;
         public LogFile()
         {
-            _fileStream = new FileStream(GetPath(), FileMode.Open, FileAccess.Read);
+            _fileStream = new FileStream(GetPath(), FileMode.Open, FileAccess.Write);
             _streamWriter = new StreamWriter(_fileStream);
         }
 
