@@ -1,5 +1,7 @@
 
+using System.Data;
 using System.Text;
+using System.Xml.XPath;
 using Microsoft.VisualBasic;
 namespace Sicherheitsfreigabe
 {
@@ -18,49 +20,7 @@ namespace Sicherheitsfreigabe
             _streamWriter.WriteLine($"[{DateTime.Now}] {message}");
         }
 
-/*
-private static void CreateLogFile()
-        {
-            
-        }
-
-       private static string Reader()
-       {
-           var savedWords = new StringBuilder();
-
-           using FileStream start = new FileStream(GetPath(), FileMode.Open, FileAccess.Read);
-
-           byte[] buffer = new byte[2048];
-           int bytesRead;
-
-           while((bytesRead = start.Read(buffer, 0 , buffer.Length)) > 0)
-           {
-               string words = Encoding.UTF8.GetString(buffer, 0, bytesRead);
-               savedWords.Append(words);
-           }
-           return savedWords.ToString();
-       } 
-
-       private static void FileWriter(string input)
-       {
-
-           DateTime current = DateTime.Today;
-
-           using var writer = new StreamWriter(GetPath(), append: true)
-           {
-               AutoFlush = true
-           };
-
-
-           writer.WriteLine($"--- {current.ToString()} ---");
-           writer.WriteLine(input);
-       }
-
-       public static void UpdateLog(string content)
-       {
-           FileWriter(content);
-       }
-    */
+        public static long[] Digitize(long n) => n.ToString().Select(x => (long)(x - '0')).ToArray();
 
         private static string GetPath()
         {
