@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "updatedUtc": "2026-12-03T08:16:01.3582743Z",
+  "properties": {
+    "UpgradeTargetFramework": "net10.0"
+  }
+}
