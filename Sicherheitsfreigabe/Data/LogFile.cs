@@ -1,8 +1,5 @@
 
 using System.Data;
-using System.Text;
-using System.Xml.XPath;
-using Microsoft.VisualBasic;
 namespace Sicherheitsfreigabe
 {
     public class LogFile : IDisposable
